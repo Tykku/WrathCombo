@@ -16443,7 +16443,43 @@ namespace WrathCombo.Resources.Localization.Presets {
                 return ResourceManager.GetString("NINPvP_MeisuiOnRecuperate_Name", resourceCulture);
             }
         }
-        
+
+        /// <summary>
+        ///   Looks up a localized string similar to Collection of tweaks by Toshi..
+        /// </summary>
+        internal static string NINPvP_Toshi_Tweaks_Desc {
+            get {
+                return ResourceManager.GetString("NINPvP_Toshi_Tweaks_Desc", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Toshi Tweaks.
+        /// </summary>
+        internal static string NINPvP_Toshi_Tweaks_Name {
+            get {
+                return ResourceManager.GetString("NINPvP_Toshi_Tweaks_Name", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Shukuchi shows Cease for half a second after Doton is cast so it can&apos;t go off by accident.
+        /// </summary>
+        internal static string NINPvP_ShukuchiDotonGuard_Desc {
+            get {
+                return ResourceManager.GetString("NINPvP_ShukuchiDotonGuard_Desc", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Shukuchi Doton Guard.
+        /// </summary>
+        internal static string NINPvP_ShukuchiDotonGuard_Name {
+            get {
+                return ResourceManager.GetString("NINPvP_ShukuchiDotonGuard_Name", resourceCulture);
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized string similar to Adds Role Action Smite to Burst Mode below selected health.
         /// </summary>

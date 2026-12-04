@@ -9453,6 +9453,11 @@ public enum Preset
     NINPvP_Smite = 120018,
 
     [PvPCustomCombo]
+    [JobInfo(Job.NIN)]
+    NINPvP_Toshi_Tweaks = 120025,
+
+    [ParentCombo(NINPvP_Toshi_Tweaks)]
+    [PvPCustomCombo]
     [ReplaceSkill(NINPvP.SeitonTenchu)]
     [JobInfo(Job.NIN)]
     NINPvP_SeitonTenchu_HPLock = 120019,
@@ -9473,12 +9478,19 @@ public enum Preset
     [JobInfo(Job.NIN)]
     NINPvP_SeitonTenchu_HPLock_NoQueue = 120022,
 
+    [ParentCombo(NINPvP_Toshi_Tweaks)]
     [PvPCustomCombo]
     [ReplaceSkill(NINPvP.ThreeMudra, PvPCommon.Recuperate)]
     [JobInfo(Job.NIN)]
     NINPvP_MeisuiOnRecuperate = 120023,
 
-    // Last value = 120023
+    [ParentCombo(NINPvP_Toshi_Tweaks)]
+    [PvPCustomCombo]
+    [ReplaceSkill(NINPvP.Shukuchi)]
+    [JobInfo(Job.NIN)]
+    NINPvP_ShukuchiDotonGuard = 120024,
+
+    // Last value = 120025
 
     #endregion
 

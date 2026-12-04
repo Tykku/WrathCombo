@@ -478,4 +478,18 @@ internal static class NINPvP
             return actionID;
         }
     }
+
+    internal class NINPvP_ShukuchiDotonGuard : CustomCombo
+    {
+        protected internal override Preset Preset => Preset.NINPvP_ShukuchiDotonGuard;
+
+        protected override uint Invoke(uint actionID)
+        {
+            if (actionID is not Shukuchi)
+                return actionID;
+
+            // Block Shukuchi for half a second after Doton so it can't be fired off by accident
+            return JustUsed(Doton, 0.5f) ? All.Cease : actionID;
+        }
+    }
 }
