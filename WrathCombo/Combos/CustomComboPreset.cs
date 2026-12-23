@@ -9137,7 +9137,7 @@ public enum Preset
     DRGPvP_Geirskogul = 116001,
 
     [PvPCustomCombo]
-    [ParentCombo(DRGPvP_Geirskogul)]
+    [ParentCombo(DRGPvP_Burst)]
     [JobInfo(Job.DRG)]
     DRGPvP_Nastrond = 116002,
 
@@ -9176,7 +9176,17 @@ public enum Preset
     [JobInfo(Job.DRG)]
     DRGPvP_Smite = 116010,
 
-    // Last value = 116010
+    [PvPCustomCombo]
+    [ParentCombo(DRGPvP_Burst)]
+    [JobInfo(Job.DRG)]
+    DRGPvP_Starcross = 116011,
+
+    [PvPCustomCombo]
+    [ParentCombo(DRGPvP_ChaoticSpringExecute)]
+    [JobInfo(Job.DRG)]
+    DRGPvP_ChaoticSpringGuard = 116012,
+
+    // Last value = 116012
 
     #endregion
 

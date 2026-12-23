@@ -2830,6 +2830,18 @@ Employs the Forced Triple Weave Anti-Drift solution.</value>
   <data name="DRGPvP_Smite_Name" xml:space="preserve">
     <value>Role Action Smite Option</value>
   </data>
+  <data name="DRGPvP_ChaoticSpringGuard_Desc" xml:space="preserve">
+    <value>Ignores the HP requirement and uses Chaotic Spring when your target is under Guard.</value>
+  </data>
+  <data name="DRGPvP_ChaoticSpringGuard_Name" xml:space="preserve">
+    <value>Guard Option</value>
+  </data>
+  <data name="DRGPvP_Starcross_Desc" xml:space="preserve">
+    <value>Adds Starcross to Burst Mode.</value>
+  </data>
+  <data name="DRGPvP_Starcross_Name" xml:space="preserve">
+    <value>Starcross Option</value>
+  </data>
   <data name="DRGPvP_WyrmwindThrust_Desc" xml:space="preserve">
     <value>Adds Wyrmwind Thrust to Burst Mode.</value>
   </data>

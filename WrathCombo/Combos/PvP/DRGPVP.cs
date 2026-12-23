@@ -116,7 +116,7 @@ internal static class DRGPvP
                 if (IsEnabled(Preset.DRGPvP_WyrmwindThrust) && LocalPlayer.HasStatus(Buffs.FirstmindsFocus) && InActionRange(WyrmwindThrust) && GetTargetDistance() >= DRGPvP_Distance_Threshold)
                     return WyrmwindThrust;
 
-                if (IsEnabled(Preset.DRGPvP_Geirskogul) && LocalPlayer.HasStatus(Buffs.StarCrossReady))
+                if (IsEnabled(Preset.DRGPvP_Starcross) && LocalPlayer.HasStatus(Buffs.StarCrossReady))
                     return Starcross;
                        
             }
@@ -124,7 +124,8 @@ internal static class DRGPvP
             {
                 if (IsEnabled(Preset.DRGPvP_ChaoticSpringSustain) && PlayerHealthPercentageHp() <= DRGPvP_CS_HP_Threshold) // Chaotic Spring as a self heal option, it does not break combos of other skills
                     return ChaoticSpring;
-                if (IsEnabled(Preset.DRGPvP_ChaoticSpringExecute) && GetTargetCurrentHP() <= 8000) // Chaotic Spring Execute
+                if (IsEnabled(Preset.DRGPvP_ChaoticSpringExecute) && (GetTargetCurrentHP() <= 8000 || // Chaotic Spring Execute
+                    IsEnabled(Preset.DRGPvP_ChaoticSpringGuard) && CurrentTarget.HasStatus(PvPCommon.Buffs.Guard, true))) // Ignore HP while target is Guarding
                     return ChaoticSpring;
             }
 

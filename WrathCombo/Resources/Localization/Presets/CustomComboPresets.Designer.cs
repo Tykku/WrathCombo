@@ -9075,6 +9075,42 @@ namespace WrathCombo.Resources.Localization.Presets {
                 return ResourceManager.GetString("DRGPvP_Smite_Name", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ignores the HP requirement and uses Chaotic Spring when your target is under Guard..
+        /// </summary>
+        internal static string DRGPvP_ChaoticSpringGuard_Desc {
+            get {
+                return ResourceManager.GetString("DRGPvP_ChaoticSpringGuard_Desc", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Guard Option.
+        /// </summary>
+        internal static string DRGPvP_ChaoticSpringGuard_Name {
+            get {
+                return ResourceManager.GetString("DRGPvP_ChaoticSpringGuard_Name", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Adds Starcross to Burst Mode..
+        /// </summary>
+        internal static string DRGPvP_Starcross_Desc {
+            get {
+                return ResourceManager.GetString("DRGPvP_Starcross_Desc", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Starcross Option.
+        /// </summary>
+        internal static string DRGPvP_Starcross_Name {
+            get {
+                return ResourceManager.GetString("DRGPvP_Starcross_Name", resourceCulture);
+            }
+        }
         
         /// <summary>
         ///   Looks up a localized string similar to Adds Wyrmwind Thrust to Burst Mode..
